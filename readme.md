@@ -7,9 +7,9 @@ A beginner etl pipeline using python, pandas and sqlite. The project processes r
 raw data csv --> extract --> transform --> load --> verify
 ```
 
-1. Extract: read, check & extract `app_store.csv`
+1. Extract: read & check `app_store.csv`
 
-2. Transform: data cleaning, transform, filter, sort & save as `top_apps.csv`
+2. Transform: data cleaning, filter, sort & save as `top_apps.csv`
 
 3. Load: transformed data into sqlite database and create table in `app_store.db`
 
