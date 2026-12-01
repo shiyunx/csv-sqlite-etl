@@ -1,7 +1,7 @@
 ## CSV to SQLite ETL: App Store
-A beginner ETL (Extract, Transform, Load) pipeline using python, pandas and sqlite. The project processes raw data, cleans and transforms the dataset, and produces a table of top rated apps for analysis.
+A beginner etl pipeline using python, pandas and sqlite. The project processes raw data, cleans and transforms the dataset, and produces a table of top rated apps for analysis.
 
-### Data Pipeline
+### ETL Pipeline
 
 ```
 raw data csv --> extract --> transform --> load --> verify
@@ -13,13 +13,12 @@ raw data csv --> extract --> transform --> load --> verify
 
 3. Load: transformed data into sqlite database and create table in `app_store.db`
 
-4. Run Pipeline: ETL
+4. Run pipeline: etl
 
 5. Sql validation: check the sql queries from sqlite database
 
 ### Tools
 - Python (pandas)
 - Sql (sqlite)
-- Git & Github
 
 - Resource: [Apple AppStore Apps (Kaggle)](https://www.kaggle.com/datasets/gauthamp10/apple-appstore-apps)
